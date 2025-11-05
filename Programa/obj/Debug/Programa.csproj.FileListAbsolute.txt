@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Semanx12\Programa\bin\Debug\Programa.exe.config
+C:\Users\UPN\Desktop\Semanx12\Programa\bin\Debug\Programa.exe
+C:\Users\UPN\Desktop\Semanx12\Programa\bin\Debug\Programa.pdb
+C:\Users\UPN\Desktop\Semanx12\Programa\obj\Debug\Programa.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Semanx12\Programa\obj\Debug\Programa.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Semanx12\Programa\obj\Debug\Programa.exe
+C:\Users\UPN\Desktop\Semanx12\Programa\obj\Debug\Programa.pdb
+C:\Users\UPN\Desktop\Semanx12\Programa\obj\Debug\Programa.exe.config

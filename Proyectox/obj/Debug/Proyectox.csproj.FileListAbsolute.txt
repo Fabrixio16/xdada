@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Semanx12\Proyectox\obj\Debug\Proyectox.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Semanx12\Proyectox\obj\Debug\Proyectox.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Semanx12\Proyectox\bin\Debug\Proyectox.exe.config
+C:\Users\UPN\Desktop\Semanx12\Proyectox\bin\Debug\Proyectox.exe
+C:\Users\UPN\Desktop\Semanx12\Proyectox\bin\Debug\Proyectox.pdb
+C:\Users\UPN\Desktop\Semanx12\Proyectox\obj\Debug\Proyectox.exe
+C:\Users\UPN\Desktop\Semanx12\Proyectox\obj\Debug\Proyectox.pdb
+C:\Users\UPN\Desktop\Semanx12\Proyectox\obj\Debug\Proyectox.exe.config
